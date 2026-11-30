@@ -1,0 +1,136 @@
+t,source_t,age_ms,fresh,schedule,advisory,reason,corridor,lane_approach,lane_offset,label,score,overlap,near,confidence,model_ms,decision_ms,overlay
+0.0,0.0,0.0,True,first frame,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,241.459,392.717,0
+0.033367,0.0,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.703,0
+0.066733,0.0,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,9.862,0
+0.1001,0.1001,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,268.71,340.758,3
+0.133467,0.1001,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,9.944,3
+0.166833,0.1001,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,6.633,3
+0.2002,0.2002,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,191.639,256.133,6
+0.233567,0.2002,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.578,6
+0.266933,0.2002,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.73,6
+0.3003,0.3003,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,235.713,301.122,9
+0.333667,0.3003,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,9.082,9
+0.367033,0.3003,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,11.049,9
+0.4004,0.4004,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,235.728,296.922,12
+0.433767,0.4004,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,9.344,12
+0.467133,0.4004,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,9.986,12
+0.5005,0.5005,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,196.651,254.981,15
+0.533867,0.5005,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,6.881,15
+0.567233,0.5005,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.846,15
+0.6006,0.6006,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,237.812,293.757,18
+0.633967,0.6006,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,11.006,18
+0.667333,0.6006,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,10.972,18
+0.7007,0.7007,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,261.779,318.273,21
+0.734067,0.7007,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,11.826,21
+0.767433,0.7007,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,11.342,21
+0.8008,0.8008,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,244.703,307.986,24
+0.834167,0.8008,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.967,24
+0.867533,0.8008,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.307,24
+0.9009,0.9009,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,226.576,288.886,27
+0.934267,0.9009,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,6.541,27
+0.967633,0.9009,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.596,27
+1.001,1.001,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,237.954,294.47,30
+1.034367,1.001,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,10.857,30
+1.067733,1.001,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,12.247,30
+1.1011,1.1011,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,227.141,281.603,33
+1.134467,1.1011,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.894,33
+1.167833,1.1011,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.474,33
+1.2012,1.2012,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,232.679,286.79,36
+1.234567,1.2012,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,11.397,36
+1.267933,1.2012,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,9.775,36
+1.3013,1.3013,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,262.599,336.493,39
+1.334667,1.3013,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,9.731,39
+1.368033,1.3013,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,6.992,39
+1.4014,1.4014,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,238.357,297.975,42
+1.434767,1.4014,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,6.971,42
+1.468133,1.4014,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.559,42
+1.5015,1.5015,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,228.919,286.721,45
+1.534867,1.5015,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,11.324,45
+1.568233,1.5015,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,10.815,45
+1.6016,1.6016,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,281.811,355.379,48
+1.634967,1.6016,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.67,48
+1.668333,1.6016,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,10.573,48
+1.7017,1.7017,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,241.251,297.128,51
+1.735067,1.7017,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.222,51
+1.768433,1.7017,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.895,51
+1.8018,1.8018,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,275.473,335.346,54
+1.835167,1.8018,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,11.765,54
+1.868533,1.8018,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,11.209,54
+1.9019,1.9019,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,265.548,335.743,57
+1.935267,1.9019,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,12.284,57
+1.968633,1.9019,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.819,57
+2.002,2.002,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,377.013,433.679,60
+2.035367,2.002,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.236,60
+2.068733,2.002,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.027,60
+2.1021,2.1021,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,250.282,324.686,63
+2.135467,2.1021,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,9.081,63
+2.168833,2.1021,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.363,63
+2.2022,2.2022,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,241.488,301.626,66
+2.235567,2.2022,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.136,66
+2.268933,2.2022,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.005,66
+2.3023,2.3023,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,255.581,315.047,69
+2.335667,2.3023,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.8,69
+2.369033,2.3023,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.783,69
+2.4024,2.4024,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,198.506,249.489,72
+2.435767,2.4024,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,6.239,72
+2.469133,2.4024,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.176,72
+2.5025,2.5025,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,194.176,247.858,75
+2.535867,2.5025,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.132,75
+2.569233,2.5025,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.053,75
+2.6026,2.6026,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,191.889,242.656,78
+2.635967,2.6026,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.183,78
+2.669333,2.6026,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.507,78
+2.7027,2.7027,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,178.089,231.122,81
+2.736067,2.7027,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.893,81
+2.769433,2.7027,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.44,81
+2.8028,2.8028,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,181.598,234.912,84
+2.836167,2.8028,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.991,84
+2.869533,2.8028,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.86,84
+2.9029,2.9029,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,171.569,225.657,87
+2.936267,2.9029,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.09,87
+2.969633,2.9029,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.58,87
+3.003,3.003,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,202.584,255.618,90
+3.036367,3.003,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.029,90
+3.069733,3.003,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.411,90
+3.1031,3.1031,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,174.483,222.915,93
+3.136467,3.1031,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,9.039,93
+3.169833,3.1031,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.027,93
+3.2032,3.2032,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,173.431,225.147,96
+3.236567,3.2032,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,6.123,96
+3.269933,3.2032,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.725,96
+3.3033,3.3033,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,182.594,233.814,99
+3.336667,3.3033,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,6.58,99
+3.370033,3.3033,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.018,99
+3.4034,3.4034,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,201.136,251.442,102
+3.436767,3.4034,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.412,102
+3.470133,3.4034,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,6.992,102
+3.5035,3.5035,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,166.651,215.123,105
+3.536867,3.5035,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.694,105
+3.570233,3.5035,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.198,105
+3.6036,3.6036,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,241.357,306.272,108
+3.636967,3.6036,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.107,108
+3.670333,3.6036,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,6.977,108
+3.7037,3.7037,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,180.317,236.592,111
+3.737067,3.7037,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.249,111
+3.770433,3.7037,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.448,111
+3.8038,3.8038,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,172.945,226.065,114
+3.837167,3.8038,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,6.776,114
+3.870533,3.8038,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,6.851,114
+3.9039,3.9039,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,171.385,221.881,117
+3.937267,3.9039,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.701,117
+3.970633,3.9039,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.38,117
+4.004,4.004,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,151.58,198.74,120
+4.037367,4.004,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.195,120
+4.070733,4.004,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.515,120
+4.1041,4.1041,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,159.606,213.744,123
+4.137467,4.1041,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.343,123
+4.170833,4.1041,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.446,123
+4.2042,4.2042,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,162.209,212.378,126
+4.237567,4.2042,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.616,126
+4.270933,4.2042,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.622,126
+4.3043,4.3043,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,177.232,229.435,129
+4.337667,4.3043,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,9.09,129
+4.371033,4.3043,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,8.078,129
+4.4044,4.4044,0.0,True,fixed interval,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,183.534,232.726,132
+4.437767,4.4044,33.37,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.371,132
+4.471133,4.4044,66.73,False,held,UNKNOWN,No reliable lane-and-road corridor.,road,False,,,0,0,0,0,,7.33,132

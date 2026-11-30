@@ -1,0 +1,39 @@
+{
+  "protocol": "Inspect source footage without model overlays. Label intervals where a visible road user occupies the apparent forward travel corridor. Mark only clearly clear intervals as negative. Omitted time is uncertain and is excluded from event scoring.",
+  "warmup_note": "The first 20 frames of the first declared clip serve as input to a separate, untimed model warm-up.",
+  "clips": [
+    {
+      "video": "video_0016.mp4",
+      "title": "Pedestrian crossing in an unmarked parking aisle",
+      "dataset_id": "JAAD 2.0 all_videos test, video_0016",
+      "duration": 6.7,
+      "positive": [[2.55, 4.35]],
+      "clear": [[0.0, 1.25], [5.3, 6.7]]
+    },
+    {
+      "video": "video_0017.mp4",
+      "title": "Roadside pedestrian beside a cart shelter",
+      "dataset_id": "JAAD 2.0 all_videos test, video_0017",
+      "duration": 6.4,
+      "positive": [],
+      "clear": [[3.9, 6.4]]
+    },
+    {
+      "video": "kitti-0001.mp4",
+      "title": "Clear front lane with parked cars and side tram tracks",
+      "dataset_id": "KITTI 2011_09_26_drive_0001, image_02 synced camera",
+      "duration": 5.5,
+      "positive": [],
+      "clear": [[0.0, 5.5]]
+    },
+    {
+      "video": "yolop-upstream.mp4",
+      "title": "Marked multi-lane road",
+      "dataset_id": "HUST YOLOP author sample, inference/videos/1.mp4",
+      "duration": 3.0,
+      "timing_only": true,
+      "positive": [],
+      "clear": []
+    }
+  ]
+}

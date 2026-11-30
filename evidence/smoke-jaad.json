@@ -1,0 +1,202 @@
+{
+  "backend": "cpu",
+  "source": "video_0016.mp4",
+  "labels": {
+    "vehicle": 279,
+    "person": 70
+  },
+  "frames": [
+    {
+      "seconds": 0.0,
+      "objects": 14,
+      "road_pixels": 266490,
+      "lane_pixels": 18801,
+      "model_ms": 228.01910000271164,
+      "perception_ms": 270.5599000037182
+    },
+    {
+      "seconds": 0.0334,
+      "objects": 14,
+      "road_pixels": 256500,
+      "lane_pixels": 19017,
+      "model_ms": 263.2683999836445,
+      "perception_ms": 304.34499999682885
+    },
+    {
+      "seconds": 0.0667,
+      "objects": 14,
+      "road_pixels": 254691,
+      "lane_pixels": 19305,
+      "model_ms": 208.6906999902567,
+      "perception_ms": 252.19929999730084
+    },
+    {
+      "seconds": 0.1001,
+      "objects": 13,
+      "road_pixels": 250335,
+      "lane_pixels": 18198,
+      "model_ms": 226.33399999176618,
+      "perception_ms": 265.8223999897018
+    },
+    {
+      "seconds": 0.1335,
+      "objects": 15,
+      "road_pixels": 254583,
+      "lane_pixels": 18558,
+      "model_ms": 235.38689999259077,
+      "perception_ms": 270.6529999995837
+    },
+    {
+      "seconds": 0.1668,
+      "objects": 16,
+      "road_pixels": 258975,
+      "lane_pixels": 17847,
+      "model_ms": 242.49539998709224,
+      "perception_ms": 285.6870999967214
+    },
+    {
+      "seconds": 0.2002,
+      "objects": 15,
+      "road_pixels": 258174,
+      "lane_pixels": 17919,
+      "model_ms": 210.40139997785445,
+      "perception_ms": 247.15270000160672
+    },
+    {
+      "seconds": 0.2336,
+      "objects": 13,
+      "road_pixels": 249804,
+      "lane_pixels": 19467,
+      "model_ms": 199.18119999056216,
+      "perception_ms": 234.5326000067871
+    },
+    {
+      "seconds": 0.2669,
+      "objects": 15,
+      "road_pixels": 258102,
+      "lane_pixels": 19449,
+      "model_ms": 230.27680002269335,
+      "perception_ms": 269.0110999974422
+    },
+    {
+      "seconds": 0.3003,
+      "objects": 15,
+      "road_pixels": 246015,
+      "lane_pixels": 19503,
+      "model_ms": 249.00190001062583,
+      "perception_ms": 294.8461000050884
+    },
+    {
+      "seconds": 0.3337,
+      "objects": 15,
+      "road_pixels": 240228,
+      "lane_pixels": 20772,
+      "model_ms": 243.90930001391098,
+      "perception_ms": 290.0377999903867
+    },
+    {
+      "seconds": 0.367,
+      "objects": 14,
+      "road_pixels": 242577,
+      "lane_pixels": 20457,
+      "model_ms": 231.53209999145474,
+      "perception_ms": 270.36389999557287
+    },
+    {
+      "seconds": 0.4004,
+      "objects": 14,
+      "road_pixels": 241011,
+      "lane_pixels": 21744,
+      "model_ms": 218.77690000110306,
+      "perception_ms": 255.44749999244232
+    },
+    {
+      "seconds": 0.4338,
+      "objects": 15,
+      "road_pixels": 245385,
+      "lane_pixels": 21546,
+      "model_ms": 259.0453000011621,
+      "perception_ms": 307.99929999921005
+    },
+    {
+      "seconds": 0.4671,
+      "objects": 14,
+      "road_pixels": 245646,
+      "lane_pixels": 21717,
+      "model_ms": 247.8007999889087,
+      "perception_ms": 296.6502000053879
+    },
+    {
+      "seconds": 0.5005,
+      "objects": 14,
+      "road_pixels": 247419,
+      "lane_pixels": 22113,
+      "model_ms": 244.25459999474697,
+      "perception_ms": 284.11400000914
+    },
+    {
+      "seconds": 0.5339,
+      "objects": 14,
+      "road_pixels": 243099,
+      "lane_pixels": 21411,
+      "model_ms": 232.55500000959728,
+      "perception_ms": 281.6465999931097
+    },
+    {
+      "seconds": 0.5672,
+      "objects": 17,
+      "road_pixels": 252963,
+      "lane_pixels": 21969,
+      "model_ms": 232.53890000341926,
+      "perception_ms": 272.1771000069566
+    },
+    {
+      "seconds": 0.6006,
+      "objects": 14,
+      "road_pixels": 253323,
+      "lane_pixels": 21870,
+      "model_ms": 288.05210000427905,
+      "perception_ms": 335.1025999872945
+    },
+    {
+      "seconds": 0.634,
+      "objects": 14,
+      "road_pixels": 247698,
+      "lane_pixels": 22302,
+      "model_ms": 219.1671999898972,
+      "perception_ms": 262.3176000051899
+    },
+    {
+      "seconds": 0.6673,
+      "objects": 15,
+      "road_pixels": 245745,
+      "lane_pixels": 24543,
+      "model_ms": 226.28669999539852,
+      "perception_ms": 271.5682999987621
+    },
+    {
+      "seconds": 0.7007,
+      "objects": 15,
+      "road_pixels": 242757,
+      "lane_pixels": 22176,
+      "model_ms": 255.70239999797195,
+      "perception_ms": 305.64370000502095
+    },
+    {
+      "seconds": 0.7341,
+      "objects": 16,
+      "road_pixels": 230742,
+      "lane_pixels": 22185,
+      "model_ms": 184.2525999963982,
+      "perception_ms": 224.96880000107922
+    },
+    {
+      "seconds": 0.7674,
+      "objects": 14,
+      "road_pixels": 226116,
+      "lane_pixels": 23814,
+      "model_ms": 227.9942999884952,
+      "perception_ms": 269.76190001005307
+    }
+  ]
+}

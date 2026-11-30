@@ -1,0 +1,6 @@
+*.onnx -text -diff -merge -filter
+*.mp4 -text -diff -merge -filter
+*.zip -text -diff -merge -filter
+*.png -text -diff -merge -filter
+assets/*-LICENSE.txt -text -filter
+evidence/** -text

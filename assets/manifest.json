@@ -1,0 +1,57 @@
+{
+  "YOLOP-LICENSE.txt": {
+    "source": "https://codeload.github.com/hustvl/YOLOP/zip/8d8f68df318c71f01d6f813c024df646c7d1978f",
+    "bytes": 1082,
+    "sha256": "97acb244135bb2ed8ca578990bc91b670d61d0c5c37fc67b17bdc252d865cd9d"
+  },
+  "YOLOX-LICENSE.txt": {
+    "source": "https://codeload.github.com/Megvii-BaseDetection/YOLOX/zip/refs/tags/0.1.1rc0",
+    "bytes": 11352,
+    "sha256": "577c03d505ec80f667ebf96ebd0cc4f6825c817ca1088ee348c48aaabd51bd92"
+  },
+  "jaad-annotations.zip": {
+    "source": "https://codeload.github.com/ykotseruba/JAAD/zip/d2feeac998366e47ecc54e5533c8a3fa61141dda",
+    "bytes": 8269631,
+    "sha256": "bc6ff1a85940df63a4bdc7b26ef9847f89f70568130ad03b1f33bdc56c0dd8d9"
+  },
+  "kitti-0001.mp4": {
+    "source": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0001/2011_09_26_drive_0001_sync.zip",
+    "bytes": 6806224,
+    "sha256": "2a70f23f2592cf1cd3fa3477978f17d66d2a6dc0717dc22ba279d4bc9ceae716"
+  },
+  "video_0016.mp4": {
+    "source": "https://data.nvision2.eecs.yorku.ca/JAAD_dataset/data/JAAD_clips.zip",
+    "bytes": 4272648,
+    "sha256": "8eaeaff332d4a6a8c1da1e6cb4d439c8ea9ae69ed904f3b11cc6fcd95cd5d277"
+  },
+  "video_0017.mp4": {
+    "source": "https://data.nvision2.eecs.yorku.ca/JAAD_dataset/data/JAAD_clips.zip",
+    "bytes": 5153665,
+    "sha256": "6fc29e7235d5a77892dddcb594f63ee91dd24044e2e75b11ef3a0ffb4387ff7a"
+  },
+  "video_0022.mp4": {
+    "source": "https://data.nvision2.eecs.yorku.ca/JAAD_dataset/data/JAAD_clips.zip",
+    "bytes": 8281958,
+    "sha256": "cfcedbb5b48a342cd959822b3561d14e40ce13bffa9a04504bed41ab8f3a137b"
+  },
+  "yolop-320-320.onnx": {
+    "source": "https://codeload.github.com/hustvl/YOLOP/zip/8d8f68df318c71f01d6f813c024df646c7d1978f",
+    "bytes": 31817335,
+    "sha256": "86d6e8b6dfdef195c061e9bcad82d9487bb5ee1ac4a1cf9a3dc4736657a07369"
+  },
+  "yolop-640-640.onnx": {
+    "source": "https://codeload.github.com/hustvl/YOLOP/zip/8d8f68df318c71f01d6f813c024df646c7d1978f",
+    "bytes": 35902568,
+    "sha256": "cd66a3e0087a7258ae07768cc02cb742eed93865727ae4c9baf969b8fa190696"
+  },
+  "yolop-upstream.mp4": {
+    "source": "https://codeload.github.com/hustvl/YOLOP/zip/8d8f68df318c71f01d6f813c024df646c7d1978f",
+    "bytes": 11807957,
+    "sha256": "2bff1074743fe24bf1fb9e9d9490103b0ede6dd079d8ba06b4b7dfb154451259"
+  },
+  "yolox_nano.onnx": {
+    "source": "https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1.1rc0/yolox_nano.onnx",
+    "bytes": 3659407,
+    "sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d"
+  }
+}

@@ -1,0 +1,5 @@
+mode,pipeline_fps,peak_rss_mib,cpu_core_equivalents,calls,model_calls_per_source_second,model_p50_ms,model_p95_ms,decision_p50_ms,decision_p95_ms,clip_runs
+yolop_only,3.91,747.21,3.931,538,24.907,189.303,258.565,248.121,323.798,4
+full,3.503,338.375,6.868,1614,24.907,223.632,264.759,280.483,331.571,12
+fixed,9.252,337.25,6.855,648,10.0,224.947,261.781,12.267,317.118,12
+adaptive,3.748,338.965,6.873,1521,23.472,222.075,264.126,282.1,329.541,12

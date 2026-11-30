@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Adaptive Edge Vision</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="{{ url_for('static', filename='vision.css') }}">
+  <script src="{{ url_for('static', filename='vision.js') }}" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true"><i></i><i></i></span>
+        <div><strong>Road Hazard Assessment</strong><span>Adaptive Edge Vision · UCS671</span></div>
+      </div>
+      <nav aria-label="Workspace">
+        <button id="review-tab" class="nav-tab active" aria-current="page">Review</button>
+        <button id="evaluation-tab" class="nav-tab">Evaluation</button>
+      </nav>
+      <div class="runtime"><span></span> Local CPU inference</div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section id="review-view" aria-labelledby="review-title">
+      <h1 id="review-title">Road scene review</h1>
+      <div class="workspace">
+        <aside class="surface setup" aria-label="Analysis setup">
+          <fieldset>
+            <legend>Source</legend>
+            <div id="examples" class="scenarios"></div>
+            <button id="pick-upload" class="secondary upload-action" aria-pressed="false" title="Select a local video up to 100 MiB. The app analyzes the first 30 seconds.">Upload video</button>
+            <input id="upload" type="file" accept="video/*,.mkv,.avi" hidden>
+            <p class="source-file" id="source-file" hidden></p>
+          </fieldset>
+          <fieldset>
+            <legend>Inference cadence</legend>
+            <div class="segments" id="mode">
+              <label title="Run both models on every decoded frame"><input type="radio" name="cadence" value="full" checked><span>Full</span></label>
+              <label title="Run on the first frame at least 100 ms after the last inference"><input type="radio" name="cadence" value="fixed"><span>Fixed</span></label>
+              <label title="Refresh based on motion, advisory state, and evidence age"><input type="radio" name="cadence" value="adaptive"><span>Adaptive</span></label>
+            </div>
+            <p id="cadence-help" class="cadence-help"></p>
+          </fieldset>
+          <button id="analyze" class="primary" disabled title="Run fresh model inference using the selected source and cadence">Analyze clip <span aria-hidden="true">→</span></button>
+          <p class="status" id="job-status" role="status"></p>
+        </aside>
+        <section class="surface playback" aria-labelledby="footage-title">
+          <div class="panel-head">
+            <div><h2 id="footage-title">Footage</h2><p id="footage-context">Choose a driving clip to begin.</p></div>
+            <div class="view-mode" aria-label="Video view">
+              <button id="original" aria-pressed="false" title="Hide annotations on the same footage">Original</button>
+              <button id="annotated" aria-pressed="true" title="Show the selected overlays">Annotated</button>
+            </div>
+          </div>
+          <div class="stage" id="stage">
+            <video id="video" playsinline preload="metadata" aria-label="Road footage"></video>
+            <canvas id="overlay" aria-hidden="true"></canvas>
+            <div id="placeholder" class="placeholder"><span></span><p id="placeholder-text">Waiting for a clip</p></div>
+            <button id="exit-expanded" class="secondary exit-expanded" title="Return to the review workspace">Exit expanded view</button>
+          </div>
+          <div class="legend" id="layers" role="group" aria-label="Overlay layers">
+            <label title="Tint the YOLOP drivable-area mask"><input type="checkbox" id="show-road" checked><span class="swatch road"></span>Drivable area</label>
+            <label title="Tint lane markings and trace the inferred corridor"><input type="checkbox" id="show-lanes" checked><span class="swatch lane"></span>Lane + corridor</label>
+            <label title="Show road-user boxes, labels, confidence and the selected candidate"><input type="checkbox" id="show-objects" checked><span class="swatch object"></span>Road users</label>
+          </div>
+          <div class="transport" role="group" aria-label="Playback controls">
+            <button id="play" class="secondary play-action" disabled title="Play or pause the analyzed clip">Play</button>
+            <button id="restart" class="secondary" disabled title="Pause and return to the first frame">Restart</button>
+            <label class="speed" title="Changes playback speed only">Speed <input id="speed" type="range" min="0.25" max="2" step="0.05" value="1" disabled aria-label="Playback speed"><output id="speed-value" for="speed">1.00×</output></label>
+            <button id="expand" class="secondary" disabled title="Expand the footage and its overlays">Expand</button>
+          </div>
+          <div class="timeline-block">
+            <div class="timeline-label"><h3>Advisory timeline</h3><output id="timecode">00:00.0 / 00:00.0</output></div>
+            <div id="timeline" class="timeline" role="group" aria-label="Alert markers">
+              <div id="progress-line" aria-hidden="true"></div>
+            </div>
+            <input id="scrub" type="range" min="0" max="1" step="0.001" value="0" disabled aria-label="Seek through footage" title="Pause and seek by source time">
+          </div>
+          <section class="run-summary" aria-label="Run measurements and export">
+            <div title="Decoded frames divided by measured pipeline work time"><span>Pipeline FPS</span><strong id="run-fps">—</strong></div>
+            <div title="95th percentile model time on fresh-inference frames"><span>Model P95</span><strong id="run-p95">—</strong></div>
+            <div title="Fresh inferences divided by decoded frames"><span>Fresh frames</span><strong id="run-calls">—</strong></div>
+            <div title="Cadence used for this result"><span>Run cadence</span><strong id="run-mode">—</strong></div>
+            <div class="exports" id="exports" hidden>
+              <a id="events-download" download title="Download alert intervals and reasons">Events CSV</a><a id="json-download" download title="Download frame records, overlays, settings and measurements">Run JSON</a>
+            </div>
+          </section>
+        </section>
+
+        <aside class="inspector" aria-label="Advisory and events">
+          <section class="surface advisory" aria-labelledby="advisory-title">
+            <h2 id="advisory-title">Current advisory</h2>
+            <div class="state" id="state" data-state="UNKNOWN"><span></span><strong>UNKNOWN</strong></div>
+            <p class="reason" id="reason">Analyze footage to see the decision evidence.</p>
+            <dl class="facts">
+              <div title="Source of the estimated travel corridor"><dt>Travel corridor</dt><dd id="corridor">—</dd></div>
+              <div title="Camera position relative to the inferred lane boundaries"><dt>Lane alignment</dt><dd id="alignment">—</dd></div>
+              <div title="Fresh model output or the age of reused evidence"><dt>Model evidence</dt><dd id="freshness">—</dd></div>
+            </dl>
+            <div class="score" id="score" hidden>
+              <div><span>Strongest candidate</span><strong id="candidate"></strong></div>
+              <meter min="0" max="1" value="0" id="score-meter" aria-label="Visual hazard score"></meter>
+              <span id="score-parts"></span>
+            </div>
+          </section>
+          <section class="surface event-panel" aria-labelledby="event-title">
+            <div class="event-head"><h2 id="event-title">Flagged events</h2><output id="event-count">0</output></div>
+            <p id="events-empty">Events appear after analysis.</p>
+            <ol id="events"></ol>
+          </section>
+        </aside>
+      </div>
+
+    </section>
+
+    <section id="evaluation-view" aria-labelledby="evaluation-title" hidden>
+      <div class="heading">
+        <div><h1 id="evaluation-title">Inference evaluation</h1><p>Compare processing cost and alert quality on the same clips.</p></div>
+        <div class="exports" id="evaluation-exports" hidden>
+          <a href="/api/evaluation/summary.csv" download>Timing CSV</a>
+          <a href="/api/evaluation/summary.json" download>Results JSON</a>
+        </div>
+      </div>
+      <p id="evaluation-status" role="status"></p>
+      <div id="evaluation-content" hidden>
+        <div class="surface gate" id="gate"></div>
+        <section class="surface eval-panel">
+          <div class="panel-head"><div><h2>Processing cost</h2><p id="evaluation-method"></p></div></div>
+          <div class="table-wrap"><table><thead><tr><th>Mode</th><th>Calls / s of video</th><th>Pipeline FPS</th><th>Model P50</th><th>Model P95</th><th>Decision P95</th></tr></thead>
+            <tbody id="timing-rows"></tbody></table></div>
+        </section>
+        <section class="surface eval-panel">
+          <div class="panel-head"><div><h2>Alert quality</h2><p>Compared against manually reviewed time intervals.</p></div></div>
+          <div class="table-wrap"><table><thead><tr><th>Method</th><th>Matched</th><th>False alerts</th><th>Missed</th><th>Onset Δ</th><th>Unknown time</th><th>Clear changes / min</th></tr></thead>
+            <tbody id="quality-rows"></tbody></table></div>
+        </section>
+        <section class="surface eval-panel">
+          <div class="panel-head"><div><h2>Pilot footage</h2><p>Scored intervals use visible road-user overlap with the apparent travel corridor.</p></div></div>
+          <ul id="evaluation-clips"></ul>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer class="shell">Research advisories for recorded footage · Image-space cues</footer>
+</body>
+</html>

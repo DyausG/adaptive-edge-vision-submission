@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "detection_confidence": 0.3,
+  "nms_iou": 0.45,
+  "anchor_x": 0.5,
+  "lane_approach": 0.65,
+  "lane_approach_seconds": 0.3,
+  "minimum_overlap": 0.25,
+  "caution_score": 0.5,
+  "stop_score": 0.72,
+  "stop_overlap": 0.6,
+  "stop_near": 0.7,
+  "stop_enter_seconds": 0.12,
+  "stop_exit_score": 0.6,
+  "clear_score": 0.4,
+  "clear_seconds": 0.3,
+  "fixed_interval": 0.1,
+  "clear_interval": 0.2,
+  "evidence_ttl": 0.3,
+  "motion_difference": 12,
+  "cut_difference": 32
+}
+

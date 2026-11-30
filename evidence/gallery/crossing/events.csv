@@ -1,0 +1,6 @@
+start,end,state,reason,peak_score
+2.2022,2.268933,CAUTION,Person overlaps the inferred corridor.,0.523
+2.335667,2.369033,CAUTION,Person overlaps the inferred corridor.,0.512
+2.769433,2.8028,CAUTION,Person overlaps the inferred corridor.,0.55
+4.004,4.037367,CAUTION,Person overlaps the inferred corridor.,0.511
+6.239567,6.272933,CAUTION,Vehicle overlaps the inferred corridor.,0.509

@@ -1,0 +1,36 @@
+{
+  "source": "yolop-upstream.mp4",
+  "source_sha256": "2bff1074743fe24bf1fb9e9d9490103b0ede6dd079d8ba06b4b7dfb154451259",
+  "backend": "cpu",
+  "model_size": 320,
+  "model_sha256": {
+    "yolop-320-320.onnx": "86d6e8b6dfdef195c061e9bcad82d9487bb5ee1ac4a1cf9a3dc4736657a07369",
+    "yolox_nano.onnx": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d"
+  },
+  "metrics": {
+    "frames": 90,
+    "calls": 90,
+    "model_calls_per_source_second": 30.0,
+    "pipeline_fps": 10.665,
+    "decode_ms": {
+      "p50": 7.921,
+      "p95": 10.535
+    },
+    "model_ms": {
+      "p50": 55.534,
+      "p95": 68.794
+    },
+    "perception_ms": {
+      "p50": 76.135,
+      "p95": 90.698
+    },
+    "decode_to_decision_ms": {
+      "p50": 91.037,
+      "p95": 109.047
+    },
+    "peak_rss_mib": 241.52,
+    "cpu_core_equivalents": 6.894,
+    "wall_seconds": 8.543
+  },
+  "threads": 4
+}

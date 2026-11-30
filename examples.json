@@ -1,0 +1,28 @@
+{
+  "road": {
+    "title": "Multi-lane traffic",
+    "file": "yolop-upstream.mp4",
+    "detail": "Daylight · YOLOP author sample"
+  },
+  "crossing": {
+    "title": "Pedestrian crossing",
+    "file": "video_0016.mp4",
+    "detail": "Unmarked aisle · JAAD 0016"
+  },
+  "roadside": {
+    "title": "Roadside pedestrian",
+    "file": "video_0017.mp4",
+    "detail": "Parking aisle · JAAD 0017"
+  },
+  "rain": {
+    "title": "Rain and poor visibility",
+    "file": "video_0022.mp4",
+    "detail": "Wet windshield · JAAD 0022"
+  },
+  "kitti": {
+    "title": "Street beside tram tracks",
+    "file": "kitti-0001.mp4",
+    "detail": "Front camera · KITTI 0001"
+  }
+}
+
